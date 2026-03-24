@@ -1,0 +1,25 @@
+@import url("home.css");
+
+.signup-shell{
+  width:420px;
+  padding:50px;
+  position:absolute;
+  inset:0;
+  margin:auto;
+  text-align:center;
+}
+
+.timeline{
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+  margin-top:30px;
+}
+
+.timeline input, .timeline button{
+  padding:14px;
+  background:transparent;
+  border:1px solid cyan;
+  color:cyan;
+}
+.timeline button:hover{background:cyan;color:black;}

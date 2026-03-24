@@ -1,0 +1,15 @@
+.img-fluid{
+    width: 100%;
+    height: auto;
+}
+@media screen and(max-width:50px) {
+    .responsive{
+        padding: 0px 20px;
+        background-color: blueviolet;
+    }
+    .responsive img{
+        width: 100%;
+        height: auto;
+    }
+    
+}

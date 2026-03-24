@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>NeoBus | Access Gate</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <div class="grid-bg"></div>
+
+  <section class="login-shell">
+    <aside class="left glass">
+      <h1>ACCESS GATE</h1>
+      <p>Authenticate to enter the Cyber Transit Hub</p>
+      <div class="pulse"></div>
+    </aside>
+
+    <main class="right glass">
+      <h2>Enter Credentials</h2>
+      <label>Cyber ID</label>
+      <input id="user" placeholder="neo_traveler_07">
+      <label>Access Key</label>
+      <input id="pass" type="password" placeholder="••••••••">
+      <button onclick="login()">Login</button>
+      <p id="msg"></p>
+      <a href="signup.html">New here? Create Account →</a>
+    </main>
+  </section>
+
+  <script src="login.js"></script>
+</body>
+</html>

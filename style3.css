@@ -1,0 +1,23 @@
+body{
+    margin: 0px;
+}
+    #box1{
+    border: 5px solid;
+    width: 250px;
+    height: 250px;
+    font-size: 20px;
+    background: yellowgreen;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    margin-left: 50px;
+}
+#box2{
+    border: 5px solid;
+    width: 250px;
+    height: 250px;
+    font-size: 20px;
+    background: blue;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    margin-left: 50px;
+}

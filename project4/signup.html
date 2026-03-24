@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="/project4/style.css" />
+</head>
+<body>
+
+<div class="container">
+  <div class="card">
+    <h2>Create Account</h2>
+    <p class="subtitle">Join SwiftBasket today</p>
+
+    <form id="signupForm">
+      <input type="text" placeholder="Full Name" required />
+      <input type="email" placeholder="Email" required />
+      <input type="password" placeholder="Password" required />
+      <input type="password" placeholder="Confirm Password" required />
+      <button type="submit">Sign Up</button>
+    </form>
+
+    <p class="link-text">
+      Already have an account?
+      <a href="/project4/login.html">Login</a>
+    </p>
+  </div>
+</div>
+
+<!-- Confirmation Modal -->
+<div class="overlay" id="signupModal">
+  <div class="modal">
+    <h2>🎉 Signup Successful</h2>
+    <p>Your account has been created</p>
+    <button onclick="closeModal('signupModal')">Go to Login</button>
+  </div>
+</div>
+
+<script src="/project4/script.js"></script>
+</body>
+</html>

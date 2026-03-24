@@ -1,0 +1,74 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+body {
+    background-color: grey ;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.card {
+    width: 300px;
+
+    
+    padding: 20px;              
+    border: 2px solid whitesmoke;    
+    margin: 20px;               
+
+    background-color: whitesmoke;
+    border-radius: 12px;
+    text-align: center;
+
+    box-shadow: 0 4px 10px black;
+}
+
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid lightgreen;
+    margin-bottom: 15px;
+}
+
+
+.card h2 {
+    margin-bottom: 5px;
+}
+
+
+.role {
+    color: grey;
+    margin-bottom: 10px;
+}
+
+
+.desc {
+    font-size: 14px;
+    color: grey;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+
+.btn {
+    padding: 10px 18px;
+    border: none;
+    background-color: green;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: green;
+}

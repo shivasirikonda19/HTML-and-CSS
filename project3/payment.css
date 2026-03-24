@@ -1,0 +1,117 @@
+/* ===== GLOBAL ===== */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+}
+
+/* ===== HEADER ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: rgba(0,0,0,0.5);
+  backdrop-filter: blur(8px);
+  position: sticky;
+  top: 0;
+}
+
+header h1 {
+  font-size: 24px;
+  color: #ff6f61;
+}
+
+header .back-btn {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* ===== PAYMENT CONTAINER ===== */
+.payment-container {
+  max-width: 500px;
+  margin: 40px auto;
+  background: rgba(255,255,255,0.05);
+  padding: 20px 30px;
+  border-radius: 14px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* ===== ORDER SUMMARY ===== */
+.order-summary h2 {
+  color: #00f5d4;
+}
+
+.order-summary p {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+/* ===== PAYMENT METHODS ===== */
+.payment-methods h2 {
+  margin-top: 20px;
+  color: #ffd166;
+}
+
+.payment-option {
+  margin: 15px 0;
+}
+
+.payment-option label {
+  margin-left: 8px;
+  font-weight: bold;
+}
+
+/* ===== CARD DETAILS ===== */
+.card-details input,
+.upi-details input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+.card-details .row {
+  display: flex;
+  gap: 10px;
+}
+
+.card-details .row input {
+  flex: 1;
+}
+
+/* ===== CONFIRM BUTTON ===== */
+.confirm-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  background: linear-gradient(135deg, #ff6f61, #ff758f);
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.confirm-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+  .payment-container {
+    margin: 20px;
+    padding: 15px;
+  }
+
+  .card-details .row {
+    flex-direction: column;
+  }
+}

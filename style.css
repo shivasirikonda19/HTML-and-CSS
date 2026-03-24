@@ -1,0 +1,25 @@
+body{
+            background-color: black;
+        }
+        h1{
+            color: white;
+            font-family:serif;
+            border-top-style: dotted;
+            border-bottom-style: dotted;
+            border-left-color: aquamarine;
+            border-left-width: 10px;
+            border-left-style: ridge;
+        }
+        p{
+            color: lightgreen;
+            font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            font-size: 18px;
+            font-weight: bold;
+            font-style: italic;
+            text-decoration: underline;
+            border-style: groove;
+            border-width: 5px;
+            border-color: aqua;
+            border-radius: 5px;
+            padding: 10px;
+        }

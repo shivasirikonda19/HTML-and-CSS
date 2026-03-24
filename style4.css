@@ -1,0 +1,35 @@
+
+* {
+    font-family: Arial, sans-serif;
+}
+
+
+p {
+    color: blue;
+}
+
+
+#mainTitle {
+    color: darkred;
+    text-align: center;
+}
+
+
+.highlight {
+    background-color: yellow;
+    font-weight: bold;
+}
+
+
+div p {
+    color: green;
+}
+
+
+input[type="text"] {
+    border: 2px solid green;
+}
+
+input[type="password"] {
+    border: 2px solid red;
+}

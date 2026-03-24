@@ -1,0 +1,32 @@
+body {
+  font-family: Arial;
+  padding: 20px;
+}
+
+header {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.page {
+  display: none;
+  margin-top: 20px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 15px;
+}
+
+.card {
+  border: 1px solid red;
+  padding: 10px;
+  text-align: center;
+}
+
+button {
+  padding: 8px;
+  cursor: pointer;
+}

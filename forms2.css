@@ -1,0 +1,15 @@
+ 
+ 
+ body {
+
+  background-color: aqua;
+  height: 100vh;
+  display: flex;
+  justify-content: center;  /* horizontal center */
+  align-items: center;      /* vertical center */
+}
+.btn{
+  background-color: blue;
+}
+ 
+

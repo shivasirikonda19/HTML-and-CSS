@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration Form</title>
+  <style>
+    body { font-family: Arial, sans-serif; }
+    form { max-width: 600px; margin: auto; }
+    label { display: block; margin-top: 12px; }
+    fieldset { margin-top: 16px; }
+  </style>
+</head>
+<body>
+
+<h2>Registration Form</h2>
+
+<form action="#" method="post" enctype="multipart/form-data">
+
+
+  <label>
+    Full Name:
+    <input type="text" name="fullname" required>
+  </label>
+
+  <label>
+    Username:
+    <input type="search" name="username">
+  </label>
+
+  <label>
+    Password:
+    <input type="password" name="password" required>
+  </label>
+
+  <label>
+    Email:
+    <input type="email" name="email">
+  </label>
+
+  <label>
+    Phone Number:
+    <input type="tel" name="phone">
+  </label>
+
+  <label>
+    Website:
+    <input type="url" name="website">
+  </label>
+
+  
+  <label>
+    Age:
+    <input type="number" name="age" min="0" max="120">
+  </label>
+
+  <label>
+    Experience Level:
+    <input type="range" name="experience" min="0" max="10">
+  </label>
+
+  
+  <label>
+    Date of Birth:
+    <input type="date" name="dob">
+  </label>
+
+  <label>
+    Preferred Time:
+    <input type="time" name="time">
+  </label>
+
+  <label>
+    Appointment (Date & Time):
+    <input type="datetime-local" name="appointment">
+  </label>
+
+  <label>
+    Birth Month:
+    <input type="month" name="birthmonth">
+  </label>
+
+  <label>
+    Birth Week:
+    <input type="week" name="birthweek">
+  </label>
+
+  
+  <label>
+    Favorite Color:
+    <input type="color" name="color">
+  </label>
+
+  
+  <fieldset>
+    <legend>Gender</legend>
+    <label><input type="radio" name="gender" value="male"> Male</label>
+    <label><input type="radio" name="gender" value="female"> Female</label>
+    <label><input type="radio" name="gender" value="other"> Other</label>
+  </fieldset>
+
+  
+  <fieldset>
+    <legend>Hobbies</legend>
+    <label><input type="checkbox" name="hobbies" value="sports"> Sports</label>
+    <label><input type="checkbox" name="hobbies" value="music"> Music</label>
+    <label><input type="checkbox" name="hobbies" value="reading"> Reading</label>
+  </fieldset>
+
+  
+  <label >
+    Country:
+    <select name="country">
+      <option value="">Select</option>
+      <option value="us">United States</option>
+      <option value="uk">United Kingdom</option>
+      <option value="in">India</option>
+    </select>
+  </label>
+
+  
+  <label>
+    About You:
+    <textarea name="about" rows="4"></textarea>
+  </label>
+
+  
+  <label>
+    Upload Profile Picture:
+    <input type="file" name="profilepic" accept="image/*">
+  </label>
+
+
+  <input type="hidden" name="form_id" value="reg123">
+
+  
+  <br><br>
+  <input type="submit" value="Register">
+  <input type="reset" value="Reset">
+  <input type="button" value="Custom Button" onclick="alert('Button clicked!')">
+
+  
+  <br><br>
+  <input
+    type="image"
+    src="https://via.placeholder.com/120x40?text=Image+Submit"
+    alt="Submit Image Button"
+  >
+
+</form>
+
+</body>
+</html>

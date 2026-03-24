@@ -1,0 +1,40 @@
+.container{
+    display: flex;
+    height: 90vh;
+    flex-wrap: wrap-reverse;
+    align-content: flex-start;
+    column-gap: 10px;
+    row-gap: 10px;
+    
+}
+.box{
+    width: 150px;
+    height: 150px;
+    font-size: 8em;
+    text-align: center;
+    border-radius: 15px;
+}
+#box1{
+    background-color: red;
+}
+#box2{
+    background-color:yellow;
+}
+#box3{
+    background-color: green;
+}
+#box4{
+    background-color: blue;
+}
+#box5{
+    background-color: gray;
+}
+#box6{
+    background-color: palevioletred;
+}
+#box7{
+    background-color: orange;
+}
+#box8{
+    background-color: skyblue;
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>E-Commerce SPA</title>
+  <link rel="stylesheet" href="/project/style.css">
+</head>
+<body>
+
+<header>
+  <h2>MyShop</h2>
+  <input type="text" id="search" placeholder="Search">
+  <button onclick="showSection('products')">Home</button>
+  <button onclick="showSection('cart')">Cart</button>
+  <button onclick="showSection('login')">Login</button>
+</header>
+
+<!-- PRODUCTS -->
+<section id="products" class="page">
+  <select id="filter">
+    <option value="all">All</option>
+    <option value="low">Below ₹5000</option>
+    <option value="high">Above ₹5000</option>
+  </select>
+  <div class="products" id="product-list"></div>
+</section>
+
+<!-- CART -->
+<section id="cart" class="page">
+  <h3>Cart Items</h3>
+  <div id="cart-items"></div>
+  <h4>Total: ₹<span id="total">0</span></h4>
+  <button onclick="showSection('checkout')">Checkout</button>
+</section>
+
+<!-- LOGIN -->
+<section id="login" class="page">
+  <h3>Login</h3>
+  <input id="email" placeholder="Email">
+  <input id="password" type="password" placeholder="Password">
+  <button onclick="login()">Login</button>
+</section>
+
+<!-- CHECKOUT -->
+<section id="checkout" class="page">
+  <h3>Checkout</h3>
+  <input placeholder="Name">
+  <input placeholder="Address">
+  <button onclick="placeOrder()">Place Order</button>
+</section>
+
+<script src="/project/index.js"></script>
+</body>
+</html>
